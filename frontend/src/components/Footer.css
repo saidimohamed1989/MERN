@@ -1,0 +1,11 @@
+.footer-custom{
+  background: linear-gradient(90deg, rgba(30,60,114,0.05), rgba(42,82,152,0.04));
+  border: none;
+  border-radius: 0;
+  padding: 1.25rem 1.5rem;
+  margin-top: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+.footer-custom .card-body{display:flex;justify-content:center;align-items:center}
+.footer-custom .card-title{color:var(--muted);font-weight:600}

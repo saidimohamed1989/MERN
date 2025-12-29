@@ -1,0 +1,43 @@
+.manage-users{
+  background: transparent;
+}
+.mu-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:1rem;
+}
+.mu-header h3{margin:0}
+.mu-actions{display:flex;gap:0.5rem}
+.mu-table .table{background:var(--card-bg);border-radius:8px;padding:0.5rem}
+.mu-table table th, .mu-table table td{vertical-align:middle}
+.btn-sm{margin-right:0.5rem}
+@media (max-width:768px){
+  .mu-header{flex-direction:column;align-items:flex-start;gap:0.5rem}
+  .mu-actions{width:100%;justify-content:flex-start}
+}
+
+.mu-add-form{background:var(--card-bg);padding:1rem;border-radius:8px;box-shadow:0 8px 20px rgba(16,24,40,0.04);margin-bottom:1rem}
+.mu-add-form input,.mu-add-form select{width:100%;padding:0.5rem;border:1px solid #e6e9ef;border-radius:6px}
+.mu-add-form h4{margin-top:0}
+
+.mu-edit{margin-top:1rem;padding:1rem;background:var(--card-bg);border-radius:8px;box-shadow:0 8px 20px rgba(16,24,40,0.04)}
+.mu-edit input,.mu-edit select{width:100%;padding:0.5rem;border:1px solid #e6e9ef;border-radius:6px}
+.mu-header h3{font-size:1.2rem}
+
+.mu-edit-form label{display:block;margin:0.5rem 0 0.25rem;font-size:0.9rem}
+.mu-edit-form input[type="text"], .mu-edit-form input[type="email"], .mu-edit-form input[type="file"], .mu-edit-form input{width:100%;padding:0.5rem;border:1px solid #e6e9ef;border-radius:6px;background:transparent;color:inherit}
+.mu-edit-form input::placeholder{color:#9aa3b2}
+.mu-edit-form select{width:100%;padding:0.5rem;border:1px solid #e6e9ef;border-radius:6px;background:transparent;color:inherit}
+
+.mu-actions{display:flex;align-items:center;gap:0.5rem}
+.mu-search{padding:0.5rem 0.75rem;border:1px solid #e6e9ef;border-radius:6px;width:280px;background:transparent;color:inherit}
+.mu-search:focus{outline:none;box-shadow:0 0 0 3px rgba(99,102,241,0.08)}
+
+/* Modal for user details */
+.mu-modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:1050}
+.mu-modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.4)}
+.mu-modal-content{position:relative;background:var(--card-bg);padding:1rem;border-radius:8px;box-shadow:0 8px 30px rgba(2,6,23,0.2);z-index:1060;max-width:420px;width:90%}
+.mu-modal-close{position:absolute;right:8px;top:8px}
+.mu-details img{display:block;margin:0 auto 0.5rem}
+.mu-details p{margin:0.25rem 0}
